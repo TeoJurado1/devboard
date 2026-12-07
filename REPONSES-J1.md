@@ -20,3 +20,14 @@ Avec 0 elle continue et avec 1 elle s’arrête
 Q10. Les tests de l'API (api/tests/) et ceux du front (front/tests/unit/) ne testent pas la même chose. Pour chacun, dites ce qui est testé et s'il s'agit de tests unitaires ou d'intégration.
 Pour le api/tests/ il test les routes de l’API et ce sont des tests d’intégration.
 Pour le front ils testent un composant Vue et ce sont des tests unitaires
+Q11. Citez deux avantages de la pull request par rapport à un push direct sur main, même pour un développeur seul.
+Le pipeline vérifie le code avant qu'il arrive sur main donc main reste toujours fonctionnel et comme ca on garde une trace de ce qui a été fait 
+Q12. Pourquoi le workflow commence-t-il par actions/checkout ?
+Parce que la machine de GitHub est neuve et vide
+Q13. Quand le lint a échoué, l'étape « Tests » s'est-elle exécutée ? Pourquoi ?
+Non parce que les étapes suivantes s’exécutent pas
+Q14. Décrivez, en 4 étapes, votre démarche face à un pipeline rouge.
+1. Ouvrir le log dans l'onglet Actions et trouver l'étape en échec
+2. Lire le message d'erreur pour comprendre la cause
+3. Reproduire et corriger en local
+4. Pousser la correction sur la même branche et vérifier que le check repasse au vert
