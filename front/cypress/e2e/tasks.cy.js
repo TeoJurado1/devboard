@@ -1,6 +1,6 @@
 // Test de bout en bout : parcours utilisateur complet,
 // du navigateur jusqu'au fichier JSON de l'API.
-describe('DevBoard - parcours utilisateur', () => {
+describe('DevBored - parcours utilisateur', () => {
   it("affiche l'application et la version de l'API", () => {
     cy.visit('/');
     cy.contains('h1', 'DevBoard');
